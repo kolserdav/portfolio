@@ -23,7 +23,7 @@
     "@kolserdav/swiper": "^4.4.5",
     "@prisma/adapter-mariadb": "^7.10.1",
     "@prisma/client": "^7.10.1",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "clsx": "^2.1.1",
     "express": "^5.3.0",
     "next": "16.4.6",
